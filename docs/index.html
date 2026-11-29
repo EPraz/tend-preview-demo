@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f2ed" />
+    <meta name="description" content="Watch Edwin's 2-minute walkthrough of the preview-before-publishing prototype built for tend's challenge." />
+    <title>Watch the walkthrough — Fuzzy Spec EPile</title>
+    <link rel="stylesheet" href="watch.css" />
+    <script src="watch.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="./" aria-label="Fuzzy Spec EPile home">Fuzzy Spec <span>EPile</span></a>
+      <a class="source-link" href="https://github.com/EPraz/tend-preview-demo">View on GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+    <main>
+      <div class="intro">
+        <p class="eyebrow">Built for tend's challenge · By Edwin</p>
+        <h1>Review first. Publish with confidence.</h1>
+        <p class="description">A quick look at editing, previewing, and safely publishing a saved revision.</p>
+      </div>
+      <figure class="player">
+        <video id="walkthrough" controls playsinline preload="metadata" poster="walkthrough-preview.jpg" aria-label="Preview before publishing walkthrough" aria-describedby="video-description">
+          <source src="walkthrough/fuzzy-spec-walkthrough.mp4" type="video/mp4" />
+          Your browser cannot play this video. <a href="walkthrough/fuzzy-spec-walkthrough.mp4">Download the MP4</a> or <a href="walkthrough/walkthrough-script.txt">read the transcript</a>.
+        </video>
+        <figcaption id="video-description"><span>2:09 <span aria-hidden="true">·</span> 1080p</span><span>English subtitles included <span aria-hidden="true">·</span> No audio</span></figcaption>
+      </figure>
+      <p id="video-error" role="alert" hidden>The video couldn't load. Refresh the page or <a href="walkthrough/fuzzy-spec-walkthrough.mp4" download>download a copy</a>.</p>
+      <section class="chapters" aria-labelledby="chapters-title">
+        <h2 id="chapters-title">Jump to a moment</h2>
+        <div class="chapter-list">
+          <button type="button" data-start="0" aria-current="true"><span>00:00</span> The goal</button>
+          <button type="button" data-start="13"><span>00:13</span> Edit &amp; preview</button>
+          <button type="button" data-start="41"><span>00:41</span> Save &amp; publish</button>
+          <button type="button" data-start="60"><span>01:00</span> Failure &amp; retry</button>
+          <button type="button" data-start="93"><span>01:33</span> Workflow &amp; tests</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>A local prototype with a simulated API. Built with Codex.</p>
+      <nav aria-label="Video resources">
+        <a href="walkthrough/walkthrough-script.txt">Read transcript</a>
+        <a href="walkthrough/fuzzy-spec-walkthrough.mp4" download>Download video</a>
+      </nav>
+    </footer>
+  </body>
+</html>

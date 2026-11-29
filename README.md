@@ -4,11 +4,13 @@ A React and TypeScript prototype built by Edwin with Codex for tend's challenge.
 
 ## Walkthrough
 
-[![Watch the preview-before-publishing walkthrough](docs/walkthrough-preview.jpg)](https://github.com/EPraz/tend-preview-demo/releases/download/v0.1.0/fuzzy-spec-walkthrough.mp4)
+[![Watch the preview-before-publishing walkthrough](docs/walkthrough-preview.jpg)](https://epraz.github.io/tend-preview-demo/)
 
-**[Watch or download the walkthrough (MP4)](https://github.com/EPraz/tend-preview-demo/releases/download/v0.1.0/fuzzy-spec-walkthrough.mp4)** — 2:09, 1080p, English subtitles, no audio. Includes pointer and focus indicators.
+**[Watch the walkthrough online](https://epraz.github.io/tend-preview-demo/)** — 2:09, 1080p, English subtitles, no audio. Includes pointer and focus indicators. The player supports fullscreen and chapter navigation.
 
-The video covers editing, desktop/mobile preview, saving and publishing a revision, a failed publication, and retrying successfully. [Subtitles (SRT)](outputs/walkthrough/fuzzy-spec-walkthrough.srt), [WebVTT](outputs/walkthrough/fuzzy-spec-walkthrough.vtt), and the [transcript](outputs/walkthrough/walkthrough-script.txt) are also included.
+The video covers editing, desktop/mobile preview, saving and publishing a revision, a failed publication, and retrying successfully. [Subtitles (SRT)](docs/walkthrough/fuzzy-spec-walkthrough.srt), [WebVTT](docs/walkthrough/fuzzy-spec-walkthrough.vtt), and the [transcript](docs/walkthrough/walkthrough-script.txt) are also included. An optional [MP4 download](https://github.com/EPraz/tend-preview-demo/releases/download/v0.1.0/fuzzy-spec-walkthrough.mp4) is available.
+
+The video page is a standalone static site in `docs/`, published through GitHub Pages from `main` → `/docs`.
 
 ## Run locally
 
