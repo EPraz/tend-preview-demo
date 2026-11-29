@@ -1,0 +1,59 @@
+00:00 — 01 / The goal
+Hi, I’m Edwin. I built this preview-before-publishing prototype with Codex for tend’s challenge.
+
+00:07 — 01 / The goal
+The goal is to review a change before it affects the live website.
+
+00:13 — 02 / Edit without publishing
+I can edit content or try sample copy. Live stays unchanged.
+
+00:18 — 02 / Preview the draft
+Preview opens a modal with the latest edits, including unsaved changes.
+
+00:24 — 02 / Desktop and mobile
+I can inspect both desktop and mobile layouts.
+
+00:29 — 02 / Review before publishing
+Publishing stays disabled until I save the draft and the saved revision is ready.
+
+00:36 — 02 / Keep the changes
+Keep editing closes the modal and preserves my changes.
+
+00:41 — 03 / Save a revision
+Now I save the draft and reopen Preview.
+
+00:47 — 03 / Publish explicitly
+Publishing applies the specific revision I reviewed, closes the modal, and updates Live.
+
+00:53 — 03 / Separate states
+Published content, saved drafts, and unsaved edits stay separate. Editing never publishes automatically.
+
+01:00 — 04 / Test a failure safely
+Next, I’ll simulate a publication failure before any changes go live.
+
+01:07 — 04 / Prepare another draft
+I change the headline, save a new draft, and open Preview.
+
+01:13 — 04 / Failure preserves the draft
+Publishing fails. The error is visible, my draft is preserved, and Live remains unchanged.
+
+01:21 — 04 / Recover and retry
+I switch back to Normal publication and retry the same draft.
+
+01:27 — 04 / The reviewed change goes live
+The retry succeeds. The reviewed content is now live.
+
+01:33 — 05 / More edge cases
+Other scenarios cover conflicting edits and a response timing out after publication succeeds.
+
+01:40 — 05 / Working with Codex
+I used Codex to develop the implementation, then directed iterations on the modal, interface, and failure cases.
+
+01:47 — 05 / Verification
+The preview updates without reloading its iframe. The project passes 18 automated tests and TypeScript checking.
+
+01:54 — 05 / Honest scope
+This is a local demo with a simulated API—no real AI or publishing service is connected.
+
+02:02 — 05 / Thanks for watching
+My focus was a clear, predictable review-and-publish flow. Thanks for watching.

@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+Hi, I’m Edwin. I built this preview-before-publishing prototype with Codex for tend’s challenge.
+
+00:00:07.000 --> 00:00:13.000
+The goal is to review a change before it affects the live website.
+
+00:00:13.000 --> 00:00:18.000
+I can edit content or try sample copy. Live stays unchanged.
+
+00:00:18.000 --> 00:00:24.000
+Preview opens a modal with the latest edits, including unsaved changes.
+
+00:00:24.000 --> 00:00:29.000
+I can inspect both desktop and mobile layouts.
+
+00:00:29.000 --> 00:00:36.000
+Publishing stays disabled until I save the draft and the saved revision is ready.
+
+00:00:36.000 --> 00:00:41.000
+Keep editing closes the modal and preserves my changes.
+
+00:00:41.000 --> 00:00:47.000
+Now I save the draft and reopen Preview.
+
+00:00:47.000 --> 00:00:53.000
+Publishing applies the specific revision I reviewed, closes the modal, and updates Live.
+
+00:00:53.000 --> 00:01:00.000
+Published content, saved drafts, and unsaved edits stay separate. Editing never publishes automatically.
+
+00:01:00.000 --> 00:01:07.000
+Next, I’ll simulate a publication failure before any changes go live.
+
+00:01:07.000 --> 00:01:13.000
+I change the headline, save a new draft, and open Preview.
+
+00:01:13.000 --> 00:01:21.000
+Publishing fails. The error is visible, my draft is preserved, and Live remains unchanged.
+
+00:01:21.000 --> 00:01:27.000
+I switch back to Normal publication and retry the same draft.
+
+00:01:27.000 --> 00:01:33.000
+The retry succeeds. The reviewed content is now live.
+
+00:01:33.000 --> 00:01:40.000
+Other scenarios cover conflicting edits and a response timing out after publication succeeds.
+
+00:01:40.000 --> 00:01:47.000
+I used Codex to develop the implementation, then directed iterations on the modal, interface, and failure cases.
+
+00:01:47.000 --> 00:01:54.000
+The preview updates without reloading its iframe. The project passes 18 automated tests and TypeScript checking.
+
+00:01:54.000 --> 00:02:02.000
+This is a local demo with a simulated API—no real AI or publishing service is connected.
+
+00:02:02.000 --> 00:02:09.000
+My focus was a clear, predictable review-and-publish flow. Thanks for watching.
